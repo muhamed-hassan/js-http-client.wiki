@@ -5,3 +5,10 @@
 ***
 
 This [**`file`**](https://github.com/muhamed-hassan/js-web-client/blob/master/integration/clients/HttpClient.js) can be embedded into any web-frontend-app to handle crud operations with the backend.
+
+***
+***
+
+## Output of tests:
+
+![](https://github.com/muhamed-hassan/js-web-client/blob/master/kb/Output%20of%20tests.png)
