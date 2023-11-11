@@ -4,4 +4,4 @@
 
 ***
 
-This file can be embedded into any web-frontend-app to handle crud operations with the backend.
+This [**`file`**](https://github.com/muhamed-hassan/js-web-client/blob/master/integration/clients/HttpClient.js) can be embedded into any web-frontend-app to handle crud operations with the backend.
